@@ -10,9 +10,9 @@ services:
   server:
     # Official upstream image. Pin to a sha-<commit> tag: Umbrel only pulls when this line changes.
     # Channels: canary (every master merge) -> nightly (daily) -> beta -> latest (stable).
-    # Current pin = stable 2026.1023.0 (commit 1b4c803816e82b0265c8422e1a804327a7ed8c54) + patches: slack-mcp-user-oauth
-    # Build key = 1b4c803816e82b0265c8422e1a804327a7ed8c54:3ca13b7caff6
-    image: ghcr.io/digitaljerry/paperclip:stable-1b4c803-patched-r71
+    # Current pin = stable 2026.1106.0 (commit d69631b01b9c658f80bf8bed389863dce82643e1) + patches: slack-mcp-user-oauth
+    # Build key = d69631b01b9c658f80bf8bed389863dce82643e1:3ca13b7caff6
+    image: ghcr.io/digitaljerry/paperclip:stable-d69631b-patched-r127
     user: "1000:1000"
     restart: on-failure
     environment:

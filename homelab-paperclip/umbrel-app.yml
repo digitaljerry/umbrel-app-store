@@ -7,7 +7,7 @@ tagline: Second Paperclip instance tracking upstream pre-releases
 icon: https://getumbrel.github.io/umbrel-apps-gallery/paperclip/icon.svg
 category: ai
 # Bump this whenever you change the image pin so Umbrel offers the update.
-version: "2026.1023.0-g1b4c803.patched.71"
+version: "2026.1106.0-gd69631b.patched.127"
 port: 8861
 description: >-
   A separate Paperclip instance (own database, login and data) running the
@@ -23,7 +23,7 @@ gallery:
   - https://getumbrel.github.io/umbrel-apps-gallery/paperclip/1.webp
   - https://getumbrel.github.io/umbrel-apps-gallery/paperclip/2.webp
   - https://getumbrel.github.io/umbrel-apps-gallery/paperclip/3.webp
-releaseNotes: "Built from stable 2026.1023.0 (commit 1b4c803816e82b0265c8422e1a804327a7ed8c54) + patches: slack-mcp-user-oauth."
+releaseNotes: "Built from stable 2026.1106.0 (commit d69631b01b9c658f80bf8bed389863dce82643e1) + patches: slack-mcp-user-oauth."
 dependencies: []
 path: ""
 defaultUsername: ""
